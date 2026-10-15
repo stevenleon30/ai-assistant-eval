@@ -5,6 +5,7 @@ Why this project exists
 AI assistants are powerful, but “good enough” isn’t enough when you need reliability, consistency, and measurable quality.
 AI Assistant Eval is designed to make assistant behavior easier to test, compare, and improve with structured evaluation workflows.
 
+
 This repository provides a practical foundation for:
 
 measuring response quality across scenarios
@@ -13,6 +14,7 @@ catching regressions before they reach users
 turning subjective “this seems better” feedback into repeatable evaluation criteria
 What it does
 This project centers on evaluation-driven development for AI assistants.
+
 
 It supports a workflow where you can:
 
@@ -29,16 +31,21 @@ Promptfoo-based benchmarking for repeatable testing
 Designed for response quality analysis
 Useful for regression testing across prompt/model changes
 JavaScript-based implementation for flexibility and accessibility
-Who this is for
-This repo is a strong fit for:
+
+
+Who this is for - This repo is a strong fit for:
 
 AI engineers building assistant workflows
 developers validating prompt changes
 product teams comparing assistant behavior
 anyone building confidence in generative AI outputs
 reviewers and stakeholders who need measurable evaluation results
-Why it matters
+
+
+Why it matters:
+
 As AI systems become more central to products and workflows, the ability to evaluate them systematically becomes a real advantage.
+
 
 This repository demonstrates experience with:
 
@@ -48,6 +55,7 @@ reproducibility and benchmarking
 quality assurance for generative systems
 practical use of modern AI tooling such as Promptfoo
 For a hiring manager or recruiter, this project signals a thoughtful approach to AI development: not just building prompts, but measuring whether they actually work.
+
 
 Core value
 The value of this project is not only in testing outputs — it’s in creating a repeatable process for improvement.
