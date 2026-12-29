@@ -30,7 +30,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
-      - name: Enforce weighted pass-rate threshold
+      - name: Enforce pass-rate thresholds (tests and weighted)
         run: node scripts/check-threshold.js results.json 0.85
 
       - name: Upload eval report
@@ -50,7 +50,7 @@ jobs:
             const results = JSON.parse(fs.readFileSync('results.json', 'utf8'));
             const stats = results.results?.stats || results.stats;
             if (!stats) return;
-            const total = stats.successes + stats.failures;
+            const total = stats.successes + stats.failures + (stats.errors ?? 0);
             const passRate = ((stats.successes / total) * 100).toFixed(1);
             github.rest.issues.createComment({
               issue_number: context.issue.number,
